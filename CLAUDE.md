@@ -1,6 +1,6 @@
 # Reglas para Claude
 
-Español de México, directo y corto.
+Respuestas a Charles: español de México, directas y cortas. README y docs: completos y profesionales, para quien los lea.
 
 ## Qué es
 Página personal/CV de Charles en GitHub Pages (`index.html`, `style.css`, `script.js`, vanilla, en inglés; contenido desde `CV.md`). `gh-pages` tiene la versión más nueva del sitio (7 commits adelante de `main`). No cambies el contenido del sitio ni `CV.md` sin que él lo pida. No corras `npm run deploy`: hace `git push --force`.
